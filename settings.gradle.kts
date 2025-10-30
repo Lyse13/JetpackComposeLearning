@@ -21,4 +21,3 @@ dependencyResolutionManagement {
 
 rootProject.name = "Jetpack Compose Masterclass"
 include(":app")
- 
